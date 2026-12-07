@@ -1,0 +1,9 @@
+node_modules/
+www/
+HOD/www/
+HOD/node_modules/
+HOD/android/
+HOD/android/app/build/
+HOD/android/.gradle/
+HOD/android/build/
+*.apk
