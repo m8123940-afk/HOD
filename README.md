@@ -1,4 +1,12 @@
+---
+title: ХОД — шахматная школа
+emoji: ♟️
+colorFrom: green
+colorTo: green
+sdk: static
+pinned: false
+license: mit
+short_description: Бесплатные шахматные уроки, задачи и игра с ботом
+---
 # ХОД
-
-Проект лежит в папке `HOD/`. При каждом push в GitHub запускается сборка APK (см. `.github/workflows/android.yml`).
-Готовый APK: вкладка **Actions** → нужный запуск → раздел **Artifacts** → `HOD-debug-apk`.
+Бесплатная шахматная школа в стиле Duolingo: уроки, задачи, дебюты, анализ партий и игра с ботом.
